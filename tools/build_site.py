@@ -718,11 +718,15 @@ def guide_page(lang, key):
         g = C.GUIDE_ORDER[k + 1]
         pager.append(f'<a href="{href(guide_path(lang, g))}">{e(C.GUIDES[lang][g]["name"])} →</a>')
     practice = cat_path(lang, 'medium' if key != 'city' else 'easy')
+    # Campagna a parte per il pulsante dell'Academy: separa chi scarica dalla
+    # lezione da chi scarica dal richiamo in fondo alla pagina.
+    academy_campaign = f'{slug_campaign(path)}-academy'
     body = f"""<div class="wrap" style="max-width:820px">
 {breadcrumb_html(lang, crumbs)}
 <h1>{e(G['h1'])}</h1>
 {''.join(parts)}
-<div class="card" style="margin-top:28px"><h3>{e(U['academy'].format(lesson=G['lesson']))}</h3><p>{e(U['academy_text'])}</p></div>
+<div class="card" style="margin-top:28px"><h3>{e(U['academy'].format(lesson=G['lesson']))}</h3><p>{e(U['academy_text'])}</p>
+<p style="margin-top:14px"><a class="btn btn-primary play-store-link" data-utm-campaign="{academy_campaign}" href="{e(play_url(academy_campaign))}" rel="noopener">{e(U['academy_link'].format(lesson=G['lesson']))}</a></p></div>
 {'' if key == 'city' else f'<p style="margin-top:20px"><a href="{href(practice)}">{e(U["practice"])}</a></p>'}
 <nav class="pager" aria-label="{U['all']}">{''.join(pager)}</nav>
 {cta_block(lang, slug_campaign(path))}

@@ -717,9 +717,11 @@ GUIDES = {
 GUIDE_UI = {
     'it': {'academy': 'Nell\'app: lezione "{lesson}" della Sudoku Academy',
            'academy_text': 'Nella Sudoku Academy di Grafite Sudoku questa tecnica è una lezione interattiva sulla griglia, con esercizi presi da schemi veri.',
+           'academy_link': 'Prova la lezione "{lesson}" nell\'app',
            'all': 'Tutte le tecniche', 'practice': 'Mettila in pratica: sudoku medi e difficili da stampare'},
     'en': {'academy': 'In the app: "{lesson}" lesson in the Sudoku Academy',
            'academy_text': 'In the Sudoku Academy of Grafite Sudoku this technique is an interactive lesson on the grid, with exercises from real puzzles.',
+           'academy_link': 'Try the "{lesson}" lesson in the app',
            'all': 'All techniques', 'practice': 'Put it into practice: medium and hard printable sudoku'},
 }
 
