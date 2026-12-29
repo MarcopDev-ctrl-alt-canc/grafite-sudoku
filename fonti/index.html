@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fonti dei post — Grafitesoft</title>
+<meta name="description" content="I documenti citati nei post di Grafitesoft: decreti, rapporti e statistiche, con il link all'originale.">
+<!-- Pagina di servizio per chi arriva dai social: non deve competere nella
+     ricerca con le pagine di sudoku del sito. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://marcopdev-ctrl-alt-canc.github.io/grafite-sudoku/fonti/">
+<meta name="theme-color" content="#F2ECDD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181F" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<style>
+:root{
+  --paper:#F2ECDD; --paper2:#E8E0CD; --card:#FBF6EA; --ink:#1C1A18;
+  /* #6E6A60 stava a 4,58:1 sul fondo carta: lo stesso grigio gia' scartato
+     sulle slide. #5A564C fa 6:1, ed e' quello che usano le slide. */
+  --muted:#5A564C; --line:#D9D0BB; --green:#237E5B;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#14181F; --paper2:#1B2029; --card:#1B2029; --ink:#ECE6D8;
+        --muted:#9A968C; --line:#2E3540; --green:#5FB58C}
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);
+  font:17px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif;
+  padding:40px 20px 56px}
+.wrap{max-width:620px;margin:0 auto}
+header{margin-bottom:28px}
+h1{font-size:25px;margin:0 0 8px;letter-spacing:-.4px}
+.tag{color:var(--muted);font-size:15px;margin:0}
+.tag+.tag{margin-top:10px}
+h2{font-size:18px;margin:34px 0 4px;letter-spacing:-.2px}
+.when{color:var(--muted);font-size:14px;margin:0 0 12px}
+.src{background:var(--card);border:1px solid var(--line);border-radius:15px;
+  padding:15px 17px;margin-bottom:13px}
+.src .t{font-weight:650;font-size:16.5px;margin-bottom:3px}
+.src .d{color:var(--muted);font-size:14.5px;margin-bottom:9px}
+.src a{color:var(--green);font-size:14.5px;word-break:break-all}
+blockquote{margin:10px 0 0;padding:0 0 0 13px;border-left:3px solid var(--line);
+  color:var(--muted);font-size:15px}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:14.5px}
+footer a{color:var(--green)}
+.indice{margin:0 0 8px;padding:0;list-style:none;columns:2;column-gap:22px}
+.indice li{margin:0 0 5px;font-size:15px;break-inside:avoid}
+.indice a{color:var(--green);text-decoration:none}
+.indice a:hover{text-decoration:underline}
+/* Sotto i 420px le due colonne sono troppo strette: meta' dei titoli andava a
+   capo. Una colonna sola. */
+@media (max-width:420px){.indice{columns:1}}
+.avviso{background:var(--paper2);border:1px solid var(--line);border-radius:15px;
+  padding:13px 15px;margin:0 0 13px;color:var(--muted);font-size:14.5px}
+.src .p{color:var(--muted);font-size:14px;margin:0 0 9px}
+/* Il blocco di numeri citta' per citta' a paragrafo era un muro di otto righe
+   sul telefono: in tabella si legge per righe. */
+.cifre{width:100%;border-collapse:collapse;margin:0 0 9px;color:var(--muted);
+  font-size:14px}
+.cifre th,.cifre td{padding:4px 0;border-bottom:1px solid var(--line);
+  text-align:right;font-variant-numeric:tabular-nums}
+.cifre th:first-child,.cifre td:first-child{text-align:left}
+.cifre thead th{font-weight:650;color:var(--ink)}
+.cifre tfoot td{font-weight:650;color:var(--ink);border-bottom:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Fonti dei post</h1>
+  <p class="tag">Ogni numero che cito viene da un documento pubblico. Qui ci sono i
+  documenti, con il link all'originale: i dati sono di chi li ha raccolti, io li
+  cito e basta.</p>
+  <p class="tag">Sono in ordine di pubblicazione. Se un post non è ancora uscito,
+  la sua voce c'è lo stesso.</p>
+</header>
+
+<ul class="indice">
+<li><a href="#salari">Trentaquattro anni, zero euro</a></li>
+<li><a href="#dottorato">Dottorato senza borsa</a></li>
+<li><a href="#callcenter">Il call center</a></li>
+<li><a href="#affitto">Diciannove anni in affitto</a></li>
+<li><a href="#citta">La citt&agrave; che non ti vuole</a></li>
+<li><a href="#tirocinio">Il listino vero</a></li>
+<li><a href="#finemese">Il fondo cassa</a></li>
+<li><a href="#divario">Il divario che non si vede</a></li>
+<li><a href="#secondolavoro">SOS Genetica</a></li>
+<li><a href="#insicurezza">Non &egrave; il carico</a></li>
+<li><a href="#salutementale">Il titolo non protegge</a></li>
+<li><a href="#permessi">Un'app che non pu&ograve; spiarti</a></li>
+</ul>
+
+<h2 id="salari">Trentaquattro anni, zero euro</h2>
+
+<div class="src">
+  <div class="t">Average annual wages</div>
+  <div class="d">OECD. Salario medio annuo per dipendente a tempo pieno equivalente,
+  in dollari a parit&agrave; di potere d'acquisto e a prezzi costanti 2025. Serie
+  dell'Italia dal 1991 al 2025, e confronto con gli altri paesi.</div>
+  <div class="p">Italia 55.457 nel 1991, 53.864 nel 2025: &minus;2,9%. Germania +35,0%,
+  Francia +33,0%, Spagna +12,5%. Dei 25 paesi con la serie completa dal 1991, solo
+  Italia e Giappone sono in calo.</div>
+  <blockquote>&laquo;Average annual wages per full-time equivalent dependent employee
+  are obtained by dividing the national-accounts-based total wage bill by the average
+  number of employees in the total economy, which is then converted in full-time
+  equivalent unit by applying the ratio of average usual weekly hours per full-time
+  employee to that of all employees.&raquo;</blockquote>
+  <p><a href="https://data-explorer.oecd.org/vis?df%5Bds%5D=dsDisseminateFinalDMZ&amp;df%5Bid%5D=DSD_EARNINGS%40AV_AN_WAGE&amp;df%5Bag%5D=OECD.ELS.SAE">La tabella su OECD Data Explorer</a></p>
+</div>
+
+<div class="src">
+  <div class="t">Rapporto BES 2026 &mdash; Benessere economico</div>
+  <div class="d">ISTAT, dati 2025. Usato per il contro-dato: negli ultimi due anni il
+  potere d'acquisto delle famiglie &egrave; cresciuto.</div>
+  <div class="p">Reddito medio disponibile pro capite +2,4% nel 2025 dopo +3,0% nel
+  2024, sopra l'andamento dei prezzi. Pagina 3 del capitolo.</div>
+  <p><a href="https://www.istat.it/wp-content/uploads/2026/10/04-Benessere-economico.pdf">Il capitolo sul sito dell'ISTAT (PDF)</a></p>
+</div>
+
+<h2 id="dottorato">Dottorato senza borsa</h2>
+
+<div class="src">
+  <div class="t">Decreto Ministeriale 14 dicembre 2021, n. 226</div>
+  <div class="d">Ministero dell'Universit&agrave; e della Ricerca &mdash; Regolamento sulle
+  modalit&agrave; di accreditamento delle sedi e dei corsi di dottorato. Pubblicato in
+  Gazzetta Ufficiale, Serie generale n. 308 del 29 dicembre 2021. Il dato citato
+  &egrave; all'articolo 9, comma 1.</div>
+  <blockquote>&laquo;Fermo restando il disposto di cui all'articolo 8, comma 3, possono
+  essere banditi posti di dottorato senza borsa, nel limite di un posto ogni tre
+  con borsa.&raquo;</blockquote>
+  <p><a href="https://www.mur.gov.it/sites/default/files/2021-12/Decreto%20Ministeriale%20n.226%20del%2014-12-2021.pdf">Il decreto sul sito del MUR (PDF)</a></p>
+</div>
+
+<div class="src">
+  <div class="t">Remuneration of Doctoral Candidates Across Europe 2024-2025</div>
+  <div class="d">Eurodoc &mdash; European Council of Doctoral Candidates and Junior
+  Researchers. Confronto fra 27 paesi europei. La scheda dell'Italia riporta la
+  borsa minima di 16.243 euro e la quota di dottorandi ammessi senza
+  finanziamento; le schede di Grecia e Irlanda descrivono i casi citati nel
+  post.</div>
+  <blockquote>&laquo;Universities may admit up to 25% of doctoral candidates without
+  funding.&raquo;</blockquote>
+  <p><a href="https://doi.org/10.5281/zenodo.22809708">Il rapporto, DOI 10.5281/zenodo.22809708</a></p>
+</div>
+
+<h2 id="callcenter">Il call center</h2>
+
+<div class="src">
+  <div class="t">Relazione annuale 2025</div>
+  <div class="d">Garante per la protezione dei dati personali.</div>
+  <div class="p">115.275 segnalazioni pervenute, di cui 104.433 per telemarketing
+  automatizzato (Tabella 13). Il rapporto di nove su dieci &egrave; una divisione fra due
+  cifre pubblicate, non un dato dell'Autorit&agrave;. Le segnalazioni non sono i reclami,
+  che nel 2025 sono stati 6.604.</div>
+  <blockquote>&laquo;Il diffuso ricorso a numerazioni VoIP fittizie, utilizzate per
+  mascherare l'effettiva linea telefonica chiamante.&raquo; (p. 117)</blockquote>
+  <blockquote>Nella stessa pagina l'Autorit&agrave; rileva la mancanza di &laquo;un adeguato
+  controllo lungo l'intera filiera&raquo;.</blockquote>
+  <p><a href="https://www.garanteprivacy.it/documents/10160/0/Relazione+2025+del+Garante+per+la+protezione+dei+dati+personali.pdf">La Relazione sul sito del Garante (PDF)</a></p>
+</div>
+
+<h2 id="affitto">Diciannove anni in affitto</h2>
+
+<div class="src">
+  <div class="t">Housing cost overburden rate by tenure status</div>
+  <div class="d">Eurostat, dataset <code>ilc_lvho07c</code>. La quota di persone che
+  spendono per l'abitazione oltre il 40% del reddito disponibile, divisa per titolo
+  di godimento della casa.</div>
+  <div class="p">Italia 2025: affitto a prezzo di mercato 22,3%, propriet&agrave; senza
+  mutuo 2,1%, totale della popolazione 5,0%. UE27: affitto di mercato 18,5%, totale
+  7,6%. Sul totale l'Italia sta meglio della media europea, perch&eacute; &egrave; un paese di
+  proprietari; su chi &egrave; in affitto sta peggio.</div>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07c/default/table?lang=en">La tabella su Eurostat</a></p>
+</div>
+
+<h2 id="citta">La citt&agrave; che non ti vuole</h2>
+
+<div class="src">
+  <div class="t">Short-stay accommodation offered via online collaborative platforms</div>
+  <div class="d">Eurostat, dataset <code>tour_ce_omn12</code>. Notti vendute in
+  alloggi brevi prenotati tramite piattaforme online. I dati arrivano dalle
+  piattaforme stesse, in base all'accordo con la Commissione europea.</div>
+  <div class="p">Italia: 76.044.409 notti nel 2019, 138.736.628 nel 2025. Lazio:
+  11.328.223 nel 2019, 21.135.583 nel 2025.</div>
+  <div class="p">Notti totali per citt&agrave;, dataset <code>tour_ce_oarc</code>:</div>
+  <table class="cifre">
+    <thead><tr><th>Citt&agrave;</th><th>2019</th><th>2025</th></tr></thead>
+    <tbody>
+    <tr><td>Roma</td><td>10.130.705</td><td>18.775.424</td></tr>
+    <tr><td>Milano</td><td>4.437.525</td><td>9.944.452</td></tr>
+    <tr><td>Napoli</td><td>2.251.160</td><td>4.219.854</td></tr>
+    <tr><td>Torino</td><td>946.370</td><td>1.876.305</td></tr>
+    <tr><td>Firenze</td><td>4.032.496</td><td>6.018.397</td></tr>
+    <tr><td>Bologna</td><td>1.147.563</td><td>2.054.497</td></tr>
+    </tbody>
+    <tfoot><tr><td>Somma delle sei</td><td>22.945.819</td><td>42.888.929</td></tr></tfoot>
+  </table>
+  <div class="p">Nella slide la somma sta come 22,9 e 42,9 milioni. La somma &egrave;
+  mia, i sei numeri sono di Eurostat.</div>
+  <blockquote>Nel dataset Milano e Napoli sono rilevate come <em>greater city</em>,
+  cio&egrave; un perimetro pi&ugrave; largo del comune; Roma, Torino, Firenze e Bologna no.
+  Per questo la slide non mette i sei numeri in classifica fra loro.</blockquote>
+  <blockquote>Queste sono notti vendute, non case sottratte alla residenza. Il nesso
+  fra affitti brevi e canoni &egrave; plausibile e molto studiato, ma non &egrave; dimostrato da
+  questo numero, e il post non lo afferma.</blockquote>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/tour_ce_omn12/default/table?lang=en">La tabella nazionale su Eurostat</a></p>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/tour_ce_oarc/default/table?lang=en">La tabella per citt&agrave; su Eurostat</a></p>
+</div>
+
+<h2 id="tirocinio">Il listino vero</h2>
+
+<div class="src">
+  <div class="t">V Rapporto di monitoraggio nazionale in materia di tirocini extracurriculari</div>
+  <div class="d">INAPP &mdash; Istituto nazionale per l'analisi delle politiche
+  pubbliche, a cura di Chiozza e Senatore, 26 novembre 2025.</div>
+  <div class="p">Indennit&agrave; minima 300 euro lordi al mese, introdotta nel 2013 e
+  confermata dalle Linee guida del 2017, da erogare per intero con una presenza di
+  almeno il 70% del monte ore mensile (p. 20, e nota 18 a p. 12). Il confronto
+  europeo &egrave; alle pagine 15-17: Spagna almeno l'80% dell'IPREM, cio&egrave; circa 440 euro
+  nel 2024; Belgio almeno met&agrave; del salario minimo nazionale, che supera i 2.000 euro
+  lordi; Germania il salario minimo pieno. Gli importi regionali italiani sono a
+  p. 21.</div>
+  <blockquote>Sono istituti diversi per disciplina, durata e platea: il confronto
+  regge sul minimo garantito, non sul resto.</blockquote>
+  <p><a href="https://oa.inapp.gov.it/handle/20.500.12916/5052">La scheda nel repository INAPP</a><br>
+  <a href="https://oa.inapp.gov.it/server/api/core/bitstreams/20583604-d3ea-4010-8d2a-c10daa07ac58/content">Il rapporto completo (PDF)</a></p>
+</div>
+
+<h2 id="finemese">Il fondo cassa</h2>
+
+<div class="src">
+  <div class="t">Rapporto BES 2026 &mdash; Benessere economico</div>
+  <div class="d">ISTAT, dati 2025. L'indicatore &egrave; la percentuale di <em>persone</em>
+  che vivono in famiglie che arrivano a fine mese con grande difficolt&agrave;. Lo
+  dichiarano le famiglie stesse.</div>
+  <div class="p">7,5% nel 2025, dal 5,8% del 2024: per l'ISTAT il peggioramento &egrave;
+  statisticamente significativo, ed &egrave; uno dei due soli indicatori di benessere
+  economico peggiorati nel 2025 (p. 9). Nel 2014 lo stesso indicatore era al 17,9%
+  (p. 2). Nello stesso decennio la povert&agrave; assoluta &egrave; salita dal 6,9% al 9,3%.</div>
+  <p><a href="https://www.istat.it/wp-content/uploads/2026/10/04-Benessere-economico.pdf">Il capitolo sul sito dell'ISTAT (PDF)</a></p>
+</div>
+
+<h2 id="divario">Il divario che non si vede</h2>
+
+<div class="avviso">Il divario complessivo di reddito (<code>earn_gr_goeg</code>) si
+ferma al 2018: l'indagine sulla struttura delle retribuzioni &egrave; quadriennale e
+quello &egrave; l'ultimo anno pubblicato. Per confrontarli, anche il divario orario qui
+&egrave; quello del 2018.</div>
+
+<div class="src">
+  <div class="t">Gender pay gap in unadjusted form</div>
+  <div class="d">Eurostat, dataset <code>sdg_05_20</code>. &Egrave; un divario
+  <em>orario</em>, e riguarda chi ha un lavoro dipendente.</div>
+  <div class="p">Italia 5,5% nel 2018, UE27 14,4%. I valori 2023 e 2024 sono
+  provvisori e oscillano di tre punti da un anno all'altro: non si usano per dire
+  che il divario &egrave; sparito.</div>
+  <blockquote>&laquo;The unadjusted Gender Pay Gap (GPG) represents the difference
+  between average gross hourly earnings of male paid employees and of female paid
+  employees as a percentage of average gross hourly earnings of male paid
+  employees.&raquo;</blockquote>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/sdg_05_20/default/table?lang=en">La tabella su Eurostat</a></p>
+</div>
+
+<div class="src">
+  <div class="t">Gender overall earnings gap</div>
+  <div class="d">Eurostat, dataset <code>earn_gr_goeg</code>, 15-64 anni.</div>
+  <div class="p">Italia 43,0% nel 2018, UE27 36,2%, Germania 41,9%, Spagna 33,0%,
+  Francia 29,6%. Stesso anno e stesso perimetro del divario orario.</div>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/earn_gr_goeg/default/table?lang=en">La tabella su Eurostat</a></p>
+</div>
+
+<div class="src">
+  <div class="t">Occupazione e part-time per sesso</div>
+  <div class="d">Eurostat, dataset <code>lfsi_emp_a</code> (tasso di occupazione),
+  <code>lfsa_eppgai</code> (part-time involontario sul totale del part-time) e
+  <code>lfsi_pt_a</code> (part-time sull'occupazione). Donne fra 20 e 64 anni, 2025.</div>
+  <div class="p">Donne che lavorano: Italia 58,0%, UE27 71,3%. Part-time non scelto:
+  Italia 46,6%, UE27 16,9%. Donne in part-time: Italia 27,7%, UE27 27,5%. Il
+  part-time in Italia non &egrave; pi&ugrave; diffuso che altrove, &egrave; pi&ugrave; imposto.</div>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table?lang=en">Tasso di occupazione</a><br>
+  <a href="https://ec.europa.eu/eurostat/databrowser/view/lfsa_eppgai/default/table?lang=en">Part-time involontario</a><br>
+  <a href="https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_a/default/table?lang=en">Part-time</a></p>
+</div>
+
+<h2 id="secondolavoro">SOS Genetica</h2>
+
+<div class="src">
+  <div class="t">Employed persons having a second job</div>
+  <div class="d">Eurostat, Indagine sulle forze di lavoro, dataset
+  <code>lfsa_e2gis</code>. Occupati fra 20 e 64 anni che dichiarano un secondo
+  lavoro.</div>
+  <div class="p">Italia 178.000 nel 2025, UE27 7.975.200 nello stesso anno. Nel
+  2024 in Italia erano 219.100.</div>
+  <blockquote>Il calo da un anno all'altro resta fuori dalle slide: l'indagine conta
+  quello che le persone dichiarano, e perch&eacute; il numero scenda nei dati non c'&egrave;
+  scritto. Le slide tengono i due numeri dello stesso anno.</blockquote>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/lfsa_e2gis/default/table?lang=en">La tabella su Eurostat</a></p>
+</div>
+
+<h2 id="insicurezza">Non &egrave; il carico, &egrave; che non cambia</h2>
+
+<div class="src">
+  <div class="t">Esposizione ai fattori di rischio per il benessere mentale sul lavoro</div>
+  <div class="d">Eurostat, dataset <code>hsw_exp3</code>. Modulo ad hoc della
+  rilevazione sulle forze di lavoro: esce ogni sette anni circa, e il 2020 &egrave;
+  l'ultimo disponibile. Sono fattori di rischio dichiarati, non diagnosi.</div>
+  <div class="p">Insicurezza del posto: Italia 8,3%, UE27 6,1%. Pressione di tempo o
+  sovraccarico: Italia 13,7%, UE27 19,5%. Le voci non sono mutuamente esclusive e
+  non si sommano; tutti i valori 2020 portano un flag di rottura di serie, quindi
+  non si confrontano con gli anni precedenti.</div>
+  <p><a href="https://ec.europa.eu/eurostat/databrowser/view/hsw_exp3/default/table?lang=en">La tabella su Eurostat</a></p>
+</div>
+
+<div class="src">
+  <div class="t">Rapporto BES 2026 &mdash; Lavoro e conciliazione dei tempi di vita</div>
+  <div class="d">ISTAT, dati 2025.</div>
+  <div class="p">Lavoratori a termine da almeno cinque anni con lo stesso datore:
+  21,3% sul totale dei lavoratori a termine, da 19,4% (p. 70). Transizioni da lavori
+  instabili a stabili: 12,3%, contro 16,6% l'anno prima (p. 71). Occupati molto
+  soddisfatti del lavoro: 47,8%, da 51,1% (p. 75). Percezione di insicurezza
+  dell'occupazione: 2,3%, in calo dal 3,2% (p. 76).</div>
+  <blockquote>L'insicurezza percepita dall'ISTAT &egrave; la quota di chi ritiene probabile
+  perdere il lavoro entro sei mesi <em>e</em> improbabile trovarne uno simile: &egrave; una
+  misura diversa da quella di Eurostat, e le due non si sommano.</blockquote>
+  <p><a href="https://www.istat.it/wp-content/uploads/2026/10/03-Lavoro-e-conciliazione-dei-tempi-di-vita.pdf">Il capitolo sul sito dell'ISTAT (PDF)</a></p>
+</div>
+
+<h2 id="salutementale">Il titolo di studio non protegge pi&ugrave;</h2>
+
+<div class="src">
+  <div class="t">Rapporto BES 2026 &mdash; Salute</div>
+  <div class="d">ISTAT, dati 2025. L'Indice di salute mentale viene dalla 36-Item
+  Short Form Survey: cinque domande, punteggio da 0 a 100. Comprende stati correlati
+  ad ansia e depressione, ma non &egrave; una diagnosi.</div>
+  <div class="p">Fra i 25-44enni, indice 68,5 per i laureati e 69,9 per chi ha al
+  massimo la licenza media: dal 2020 la relazione con il titolo di studio si &egrave;
+  capovolta (p. 37). Per et&agrave;: 70,6 fra i 14-24enni e 69,0 fra i 25-44enni, entrambi
+  in calo di oltre un punto dal 2016, mentre salgono 45-64 (68,6) e over 65 (67,1);
+  il divario fra i pi&ugrave; giovani e gli over 65 passa da 7,1 a 3,5 punti (p. 36).</div>
+  <div class="p">Su tutti i 25 anni e pi&ugrave; il titolo di studio paga ancora: indice
+  69,0 per chi ha almeno la laurea e 67,2 per chi ha al massimo la licenza media
+  (p. 37). Il capovolgimento riguarda la sola classe 25-44 anni.</div>
+  <blockquote>Un punto e mezzo su una scala da 0 a 100 &egrave; poco, e l'indice
+  complessivo del paese dal 2016 &egrave; migliorato. Il dato non dice che i laureati
+  stanno male: dice che non stanno pi&ugrave; meglio.</blockquote>
+  <p><a href="https://www.istat.it/wp-content/uploads/2026/10/01-Salute.pdf">Il capitolo sul sito dell'ISTAT (PDF)</a></p>
+</div>
+
+<h2 id="permessi">Un'app che non pu&ograve; spiarti</h2>
+
+<div class="src">
+  <div class="t">I permessi dichiarati dalle due app</div>
+  <div class="d">Qui la fonte non &egrave; un istituto: &egrave; il manifest Android delle app
+  pubblicate, e si controlla dalla scheda del Play Store senza credere a me. In
+  fondo alla scheda: <em>Informazioni sull'app</em>, <em>Autorizzazioni dell'app</em>,
+  <em>Vedi altro</em>.</div>
+  <div class="p">Grafite Parole: nessun permesso. Grafite Sudoku: fotocamera,
+  notifiche, avvio al riavvio, vibrazione. Nessuna delle due dichiara
+  <code>android.permission.INTERNET</code>, e senza quel permesso Android non
+  consente di aprire una connessione di rete.</div>
+  <blockquote>Nei manifest compare anche una voce
+  <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>: la aggiunge AndroidX da
+  sola, &egrave; un permesso che l'app concede a s&eacute; stessa per non esporre i propri
+  receiver, e non d&agrave; accesso a nessun dato.</blockquote>
+  <p><a href="https://play.google.com/store/apps/details?id=com.grafitesoft.grafiteparole">Grafite Parole sul Play Store</a><br>
+  <a href="https://play.google.com/store/apps/details?id=com.grafitesoft.grafitesudoku">Grafite Sudoku sul Play Store</a></p>
+</div>
+
+<footer>
+  <p>Se trovi un errore in una di queste citazioni scrivimelo: lo correggo e lo
+  dico nel post.</p>
+  <p><a href="../">Grafite Sudoku</a> · <a href="../sudoku-da-stampare/">Sudoku da stampare, gratis</a></p>
+</footer>
+</div>
+</body>
+</html>
