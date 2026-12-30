@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grafitesoft — i link</title>
+<meta name="description" content="I link del profilo Instagram di Grafitesoft: le fonti dei post, le due app e i sudoku da stampare.">
+<!-- Pagina di smistamento per il link in bio di Instagram, come /go/ lo e' per
+     TikTok: non deve competere nella ricerca con le pagine vere del sito. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://marcopdev-ctrl-alt-canc.github.io/grafite-sudoku/bio/">
+<meta name="theme-color" content="#F2ECDD" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181F" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<style>
+:root{
+  --paper:#F2ECDD; --paper2:#E8E0CD; --card:#FBF6EA; --ink:#1C1A18;
+  /* Stesso grigio delle slide e della pagina delle fonti: #6E6A60 sul fondo
+     carta sta a 4,58:1, sotto la soglia. Questo fa 6:1. */
+  --muted:#5A564C; --line:#D9D0BB; --green:#237E5B;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#14181F; --paper2:#1B2029; --card:#1B2029; --ink:#ECE6D8;
+        --muted:#9A968C; --line:#2E3540; --green:#5FB58C}
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);
+  font:17px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif;
+  padding:40px 20px 56px}
+.wrap{max-width:480px;margin:0 auto}
+header{text-align:center;margin-bottom:26px}
+header img{width:72px;height:72px;border-radius:18px}
+h1{font-size:25px;margin:14px 0 6px;letter-spacing:-.4px}
+.tag{color:var(--muted);font-size:15px;margin:0}
+a.card{display:flex;gap:14px;align-items:center;text-decoration:none;
+  color:inherit;background:var(--card);border:1px solid var(--line);
+  border-radius:15px;padding:15px 17px;margin-bottom:13px;
+  /* Il bersaglio sul telefono resta sopra i 44px anche con una riga sola. */
+  min-height:62px}
+a.card:hover,a.card:focus-visible{border-color:var(--green)}
+a.card:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+a.card img{width:52px;height:52px;border-radius:13px;flex:none}
+.txt{min-width:0}
+.t{font-weight:650;font-size:17px}
+.d{color:var(--muted);font-size:14.5px}
+.go{margin-left:auto;color:var(--green);font-weight:650;font-size:15px;flex:none}
+.more{margin-top:26px;font-size:14.5px;color:var(--muted);text-align:center}
+.more a{color:var(--green)}
+footer{margin-top:30px;text-align:center;color:var(--muted);font-size:13px;line-height:1.5}
+footer a{color:var(--green)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img src="../assets/avatar.png" alt="" width="72" height="72">
+  <h1>Grafitesoft</h1>
+  <p class="tag">Dati verificati sul lavoro in Italia, e due app di enigmistica
+  che funzionano senza rete.</p>
+</header>
+
+<a class="card" href="../fonti/">
+  <img src="../assets/avatar.png" alt="" width="52" height="52">
+  <span class="txt">
+    <span class="t">Le fonti dei post</span><br>
+    <span class="d">Ogni numero citato, con istituto, anno e link all'originale</span>
+  </span>
+  <span class="go">Apri&nbsp;&rsaquo;</span>
+</a>
+
+<!-- Gli href qui sotto funzionano anche senza JavaScript: portano gia' la
+     campagna del link in bio. Lo script aggiunge solo `utm_content` col post
+     da cui arriva la visita (?v=...). Stessa meccanica di /go/. -->
+<a class="card" id="sudoku"
+   href="https://play.google.com/store/apps/details?id=com.grafitesoft.grafitesudoku&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dlinkinbio"
+   rel="noopener">
+  <img src="../assets/icon.png" alt="" width="52" height="52">
+  <span class="txt">
+    <span class="t">Grafite Sudoku</span><br>
+    <span class="d">Classico, Killer, Sandwich, Futoshiki, X, City, e l'Accademia</span>
+  </span>
+  <span class="go">Scarica&nbsp;&rsaquo;</span>
+</a>
+
+<a class="card" id="parole"
+   href="https://play.google.com/store/apps/details?id=com.grafitesoft.grafiteparole&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dlinkinbio"
+   rel="noopener">
+  <img src="../assets/parole-icon.png" alt="" width="52" height="52">
+  <span class="txt">
+    <span class="t">Grafite Parole</span><br>
+    <span class="d">Parole da trovare, e sotto una frase nascosta</span>
+  </span>
+  <span class="go">Scarica&nbsp;&rsaquo;</span>
+</a>
+
+<p class="more">
+  Prima di scaricare: <a href="../play/">gioca un sudoku nel browser</a>
+  &middot; <a href="../sudoku-da-stampare/">sudoku da stampare, gratis</a>
+</p>
+
+<footer>
+  Nessun account, nessuna analitica, nessun SDK di terze parti.<br>
+  <a href="mailto:grafitesoft@gmail.com">grafitesoft@gmail.com</a>
+</footer>
+
+</div>
+
+<script>
+// Il link in bio e' uno solo, ma le visite arrivano da post diversi: `?v=`
+// finisce in `utm_content` e `?s=` cambia la sorgente (instagram per difetto).
+// Play Console legge solo il parametro `referrer`, quindi va ricostruito per
+// intero e codificato: contiene `=` e `&`.
+(function () {
+  var q = new URLSearchParams(location.search);
+  var source = (q.get('s') || 'instagram').replace(/[^a-z0-9_-]/gi, '').slice(0, 24);
+  var post = (q.get('v') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
+  if (!source) source = 'instagram';
+  document.querySelectorAll('a.card[id]').forEach(function (a) {
+    var id = a.href.split('id=')[1].split('&')[0];
+    var ref = 'utm_source=' + source + '&utm_medium=bio&utm_campaign=linkinbio';
+    if (post) ref += '&utm_content=' + post;
+    a.href = 'https://play.google.com/store/apps/details?id=' + id +
+             '&referrer=' + encodeURIComponent(ref);
+  });
+})();
+</script>
+</body>
+</html>
